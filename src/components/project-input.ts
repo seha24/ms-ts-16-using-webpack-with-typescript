@@ -1,12 +1,12 @@
 // import { someObject } from './base-component.js';
-import Component from './base-component.js';
+import Component from './base-component';
 
 // import { Validatable, validate } from '../utils/validation.js';
-import * as Validation from '../utils/validation.js';
+import * as Validation from '../utils/validation';
 
 // import { Autobind as autobind} from '../decorators/autobind.js';
-import { Autobind } from '../decorators/autobind.js';
-import { projectState } from '../state/project-state.js';
+import { Autobind } from '../decorators/autobind';
+import { projectState } from '../state/project-state';
 
 //import {  } from
 

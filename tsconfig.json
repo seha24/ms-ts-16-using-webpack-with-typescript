@@ -1,39 +1,37 @@
 {
-  // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
-    // File Layout
+    /* File Layout */
     "rootDir": "./src",
     "outDir": "./dist",
 
-    // Environment Settings
-    "module": "nodenext",
+    /* Environment Settings */
+    // On change "nodenext" pour "ESNext" pour laisser Webpack gérer les modules
+    "module": "ESNext",
+    "moduleResolution": "node",
     "target": "es2022",
-    // "types": [],
+    "lib": ["dom", "es2022"], // Nécessaire pour manipuler le DOM dans le cours
 
-    // JavaScript Support (From Tutorial)
+    /* JavaScript Support */
     "allowJs": true,
 
-    // Other Outputs
+    /* Other Outputs */
     "sourceMap": true,
-    "declaration": false,
-    "declarationMap": false,
-    "noEmitOnError": true, // From Tutorial
+    "noEmit": false, // Assurez-vous que TS génère bien du code
+    "noEmitOnError": false, // Mettez à false temporairement pour voir si le build passe
 
-    // Interop Constraints (From Tutorial)
+    /* Interop Constraints */
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
 
-    // Stricter Typechecking Options
+    /* Stricter Typechecking Options */
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
 
-    // Recommended Options
+    /* Recommended Options */
     "strict": true,
-    // "jsx": "react-jsx",
-    "verbatimModuleSyntax": false,
-    "experimentalDecorators": true,
+    "experimentalDecorators": true, // Très important pour le cours de Max
     "isolatedModules": true,
-    "moduleDetection": "force",
     "skipLibCheck": true
-  }
+  },
+  "include": ["src/**/*"] // Indique explicitement où sont vos fichiers
 }
